@@ -4,4 +4,6 @@ To place a banner across the top of the site, follow the instructions in [Emerge
 
 ## Minutes and Agendas
 
-Files placed in the `agendas` and `minutes` folders in [Google Cloud Storage](https://console.cloud.google.com/storage/browser/static.rutherford-nj.com/borough-clerk/mayor-and-council/) will appear on the site automatically, in the order they were uploaded.
+Sign into Rutherfordboroughhall@gmail.com and click on the following link (or bookmark it)[Google Cloud Storage](https://console.cloud.google.com/storage/browser/static.rutherford-nj.com/borough-clerk/mayor-and-council/) 
+
+Files placed in the `agendas` and `minutes` folders will appear on the site automatically, in the order they were uploaded.
