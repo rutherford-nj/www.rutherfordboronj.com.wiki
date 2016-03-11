@@ -8,9 +8,19 @@ Jekyll is a program that makes building template-based, blog-aware websites easy
 
 ## Travis CI
 
-The configuration for Travis CI can be found [in the repository](https://github.com/rutherford-nj/www.rutherford-nj.com/blob/master/.travis.yml).
+The configuration for Travis CI can be found [in the repository](https://github.com/rutherford-nj/www.rutherford-nj.com/blob/master/.travis.yml). While Travis CI is not a necessary part of the equation, it drastically simplifies the edit-to-deploy process. Below is a diagram of what happens after each commit to the GitHub repository.
 
 ![Build Process](images/build-process.png)
+
+On commit, GitHub sends a Webhook POST message to Travis CI. Travis CI:
+
+1. Downloads the entire repository to a machine.
+2. Installs Jekyll and [html-proofer](html-proofer).
+3. Runs `jekyll build` on the repository, which creates a _site directory containing the site which will be published.
+4. Runs html-proofer on _site, checking for various errors (bad links, mis-authored HTML, etc.).
+5. Copies the entire contents of _site to the www.rutherford-nj.com bucket in Cloud Storage.
+
+If the html-proofer step fails for any reason, the "deploy to Cloud Storage" step will not occur, and the site will not be updated.
 
 ## Google Cloud Storage
 
