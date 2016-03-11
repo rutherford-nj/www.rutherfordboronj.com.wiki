@@ -1,5 +1,3 @@
-![Build Process](images/build-process.png)
-
 ## GitHub
 
 The site is managed almost entirely through GitHub. The [rutherford-nj/www.rutherford-nj.com repository](https://github.com/rutherford-nj/www.rutherford-nj.com) houses the configuration for a Jekyll-based website, which automatically publishes to www.rutherford-nj.com (see the section on Travis CI below).
@@ -11,6 +9,8 @@ Jekyll is a program that makes building template-based, blog-aware websites easy
 ## Travis CI
 
 The configuration for Travis CI can be found [in the repository](https://github.com/rutherford-nj/www.rutherford-nj.com/blob/master/.travis.yml).
+
+![Build Process](images/build-process.png)
 
 ## Google Cloud Storage
 
