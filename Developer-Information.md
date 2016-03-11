@@ -22,6 +22,12 @@ On commit, GitHub sends a Webhook POST message to Travis CI. Travis CI:
 
 If the html-proofer step fails for any reason, the "deploy to Cloud Storage" step will not occur, and the site will not be updated.
 
+## Notes on Jekyll and Travis CI
+
+Jekyll is not strictly necessary for the site to function. The result of `jekyll build` is a fully functioning static website which can be modified through normal means and changed directly on the hosting provider.
+
+Just as Jekyll is not necessary, neither is Travis CI. Another option for deploying is to modify the Jekyll site and manually run `jekyll build` when it's time to deploy the site. The resulting `_site` directory can be manually uploaded to any hosting provider. Doing so would not be as pleasant as using Jekyll and the continuous build process, but it would work.
+
 ## Google Cloud Storage
 
 There are two buckets that host all of the content on the site. Both buckets are managed within the Google Cloud Platform project [rutherford-nj](https://console.cloud.google.com/home/dashboard?project=rutherford-nj).
