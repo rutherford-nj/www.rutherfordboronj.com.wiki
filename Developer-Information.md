@@ -14,7 +14,7 @@ The configuration for Travis CI can be found [in the repository](https://github.
 
 ## Google Cloud Storage
 
-There are two buckets that host all of the content on the site.
+There are two buckets that host all of the content on the site. Both buckets are managed within the Google Cloud Platform project [rutherford-nj](https://console.cloud.google.com/home/dashboard?project=rutherford-nj).
 
 ### www.rutherford-nj.com
 
