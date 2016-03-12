@@ -34,7 +34,11 @@ There are two buckets that host all of the content on the site. Both buckets are
 
 ### www.rutherford-nj.com
 
-The main content for the site is hosted in a bucket named [www.rutherford-nj.com](https://console.cloud.google.com/storage/browser/www.rutherford-nj.com/?project=rutherford-nj). This bucket is automatically updated with the results of the `jekyll build` by Travis CI.
+The main content for the site is hosted in a bucket named [www.rutherford-nj.com](https://console.cloud.google.com/storage/browser/www.rutherford-nj.com/?project=rutherford-nj). This bucket is automatically updated with the results of the `jekyll build` by Travis CI. This bucket is only updated when the `master` branch is modified.
+
+### beta.rutherford-nj.com
+
+The main content for the site is hosted in a bucket named [beta.rutherford-nj.com](https://console.cloud.google.com/storage/browser/beta.rutherford-nj.com/?project=rutherford-nj). This bucket is automatically updated with the results of the `jekyll build` by Travis CI. This bucket is only updated when the `beta` branch is modified. Typically changes should be made on the `beta` branch, validated on beta.rutherford-nj.com, then a pull request should be made to merge `beta` into `master`.
 
 ### static.rutherford-nj.com
 
