@@ -1,4 +1,4 @@
-When you have confirmed that beta.rutherford-nj.com is good to "go live", follow these steps:
+All changes happen by default on the `beta` branch. When you have confirmed that beta.rutherford-nj.com is good to "go live", follow these steps:
 
 First, visit the [branches](https://github.com/rutherford-nj/www.rutherford-nj.com/branches) page of the repository and delete the www branch by clicking one of the red trash cans on the right side of the page.  
 ![Deploy Step 3](images/deploy-step-3.png)
