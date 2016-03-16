@@ -11,7 +11,7 @@
 
 ### When to start without special characters
 
-When editing `departments/recreation/index.md`, if you wanted to link to events.md, the link would be `events/` because you're adding `events/` to the URL. You do this when the page you are linking to is deeper in the URL structure than the page you are editing.
+When editing `departments/recreation/index.md`, if you wanted to link to `departments/recreation/events.md`, the link would be `events/` because you're adding `events/` to the URL. You do this when the page you are linking to is deeper in the URL structure than the page you are editing.
 
 ### When to start with ../
 
