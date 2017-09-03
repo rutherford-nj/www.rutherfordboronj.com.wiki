@@ -16,9 +16,9 @@ On commit, GitHub sends a Webhook POST message to Travis CI. Travis CI:
 
 1. Downloads the entire repository to a machine.
 2. Installs Jekyll and [html-proofer](html-proofer).
-3. Runs `jekyll build` on the repository, which creates a _site directory containing the site which will be published.
-4. Runs html-proofer on _site, checking for various errors (bad links, mis-authored HTML, etc.).
-5. Copies the entire contents of _site to the Firebase Hosting project.
+3. Runs `jekyll build` on the repository, which creates a `_site` directory containing the site which will be published.
+4. Runs `html-proofer` on `_site`, checking for various errors (bad links, mis-authored HTML, etc.).
+5. Copies the entire contents of `_site` to the Firebase Hosting project.
 
 If the html-proofer step fails for any reason, the "deploy to Firebase Hosting" step will not occur, and the site will not be updated.
 
