@@ -8,9 +8,7 @@ Jekyll is a program that makes building template-based, blog-aware websites easy
 
 ## Travis CI
 
-The configuration for Travis CI can be found [in the repository](https://github.com/rutherford-nj/www.rutherford-nj.com/blob/master/.travis.yml). While Travis CI is not a necessary part of the equation, it drastically simplifies the edit-to-deploy process. Below is a diagram of what happens after each commit to the GitHub repository.
-
-![Build Process](images/build-process.png)
+The configuration for Travis CI can be found [in the repository](https://github.com/rutherford-nj/www.rutherford-nj.com/blob/master/.travis.yml). While Travis CI is not a necessary part of the equation, it drastically simplifies the edit-to-deploy process. [Here is a diagram](https://mermaidjs.github.io/mermaid-live-editor/#/view/c2VxdWVuY2VEaWFncmFtCiAgICBEZXZlbG9wZXItPj5HaXRIdWI6IE1ha2UgQ2hhbmdlCiAgICBHaXRIdWItPj5UcmF2aXMgQ0k6IEhleSwgc29tZXRoaW5nIGNoYW5nZWQKICAgIFRyYXZpcyBDSS0+PkdpdEh1YjogRG93bmxvYWQgc2l0ZSBjb25maWd1cmF0aW9uCiAgICBUcmF2aXMgQ0ktPj5UcmF2aXMgQ0k6IEJ1aWxkIHNpdGUKICAgIFRyYXZpcyBDSS0+PkZpcmViYXNlIEhvc3Rpbmc6IERlcGxveSBzaXRlIGlmIGJ1aWxkIHN1Y2NlZWRzCiAgICBUcmF2aXMgQ0ktLT4+RGV2ZWxvcGVyOiBFbWFpbCBpZiBidWlsZCBmYWlscw==) of what happens after each commit to the GitHub repository.
 
 On commit, GitHub sends a Webhook POST message to Travis CI. Travis CI:
 
