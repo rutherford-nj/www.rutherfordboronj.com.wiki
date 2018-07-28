@@ -18,4 +18,4 @@ Navigate to the [**home page of the GitHub Repository**](https://github.com/ruth
 Type in **www** in the "Find or create a branch..." box, then click the option to "Create branch: www".  
 ![Branch Create](images/deploy/branch-create.png)
 
-Once you've done this, the [**Travis CI build**](https://travis-ci.org/rutherford-nj/www.rutherford-nj.com/builds) should start and when complete, it will update www.rutherford-nj.com.
+Once you've done this, the [**Travis CI build**](https://travis-ci.org/rutherford-nj/www.rutherford-nj.com/builds) should start and when complete, it will update www.rutherfordboronj.com.
