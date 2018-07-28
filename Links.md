@@ -2,10 +2,10 @@
 
 | Filename | Resulting URL |
 |----------|---------------|
-| departments/recreation/index.md | www.rutherford-nj.com/departments/recreation/ |
-| departments/recreation/events.md | www.rutherford-nj.com/departments/recreation/events/ |
-| departments/recreation/forms.md | www.rutherford-nj.com/departments/recreation/forms/ |
-| committees/index.md | www.rutherford-nj.com/committees/ |
+| departments/recreation/index.md | www.rutherfordboronj.com/departments/recreation/ |
+| departments/recreation/events.md | www.rutherfordboronj.com/departments/recreation/events/ |
+| departments/recreation/forms.md | www.rutherfordboronj.com/departments/recreation/forms/ |
+| committees/index.md | www.rutherfordboronj.com/committees/ |
 
 ## Example Links
 
